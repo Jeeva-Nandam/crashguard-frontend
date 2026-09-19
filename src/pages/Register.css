@@ -1,0 +1,7 @@
+.feature-list { display: flex; flex-direction: column; gap: 14px; }
+.feature-item { display: flex; align-items: center; gap: 12px; font-size: 15px; color: var(--text-2); }
+.feature-dot { color: var(--acid); font-size: 10px; flex-shrink: 0; }
+.otp-badge { font-size: 40px; margin-bottom: 8px; }
+.link-btn { background: none; border: none; color: var(--acid); cursor: pointer; font-size: inherit; font-family: inherit; font-weight: 500; padding: 0; }
+.link-btn:hover { text-decoration: underline; }
+.link-btn:disabled { color: var(--text-3); cursor: not-allowed; text-decoration: none; }
